@@ -3,7 +3,7 @@ Welcome to the assec wiki!
 # Documentation
 
 - [Utiliser Git](./pages/0_utiliser-git.md)
-- [NVM](./nvm.md)
+- [Node Version Manager (NVM)](Node-Version-Manager-NVM)
 - [Yarn](./yarn.md)
 - [Docker](./docker.md)
 - [MongDB](mongodb)
