@@ -1,5 +1,4 @@
-# How to use YARN
-https://yarnpkg.com/fr/
+[Offical Documentation](https://yarnpkg.com/fr/)
 
 **Add a new Dependencies**
 ```bash

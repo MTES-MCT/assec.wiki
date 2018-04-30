@@ -1,5 +1,4 @@
-# How to use GIT
-https://git-scm.com
+[Official Documentation](https://git-scm.com)
 
 ## Main
 
@@ -33,7 +32,7 @@ git push
 git push --force-with-lease
 ```
 
-## Rebase
+## Rebasing
 
 **Rebasing from a specific commit**
 ```bash
