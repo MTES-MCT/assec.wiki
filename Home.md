@@ -1,5 +1,3 @@
-# Welcome to the ASSEC wiki!
-
 # Requirements
 
 - [Node Version Manager (NVM)](Node-Version-Manager-NVM)

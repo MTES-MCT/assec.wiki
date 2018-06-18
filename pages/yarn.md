@@ -1,5 +1,3 @@
-# Yarn
-
 [Offical Documentation](https://yarnpkg.com/fr/)
 
 **Ajouter une nouvelle librairie pour une application**
