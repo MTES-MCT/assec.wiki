@@ -1,28 +1,22 @@
+# Yarn
+
 [Offical Documentation](https://yarnpkg.com/fr/)
 
-**Add a new Dependencies**
+**Ajouter une nouvelle librairie pour une application**
 ```bash
-cd myrepo
-yarn add package1 <package2 ...>
+cd <nom_application>
+yarn add package-1 <package-2 ...>
+# yarn add package-1 <package-2 ...> --dev
+# yarn add package-1@<specific_version> <...> --save-exact
 ```
 
-**Add a new DevDependencies**
+**Ajouter une nouvelle librairie pour toutes les applications**
 ```bash
-yarn add package1 <...> --dev
+yarn add package -W
 ```
 
-**Add a new Dependencies in a specific version**
+**Supprimer une librairie**
 ```bash
-yarn add package1@<semver> <...> --save-exact
-```
-
-**Add a new Dependencies to the main package**
-```bash
-yarn add package1 -W
-```
-
-**Remove a Dependencies**
-```bash
-cd myrepo
-yarn remove package1 package2 ...
+cd <nom_application>
+yarn remove package-1 package-2 ...
 ```

@@ -1,7 +1,10 @@
 # Welcome to the ASSEC wiki!
 
-- [Utiliser Git](Use-GIT-in-ASSEC)
+# Requirements
+
 - [Node Version Manager (NVM)](Node-Version-Manager-NVM)
+- [NodeJS v8.11.0](https://nodejs.org/en/)
+- [Utiliser Git](Use-GIT-in-ASSEC)
 - [Yarn](YARN)
 - [Docker](Docker)
 - [MongDB](MongoDB)
