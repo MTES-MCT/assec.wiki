@@ -1,14 +1,26 @@
 # Requirements
 
+- [The Twelve-Factor App](https://12factor.net/fr/)
 - [Node Version Manager (NVM)](https://github.com/creationix/nvm)
 - [NodeJS v8.11.0](https://nodejs.org/en/)
-- [Git](https://git-scm.com)
 - [Yarn](https://yarnpkg.com/lang/en/)
-- [Docker](https://docs.docker.com/reference/)
-- [MongDB](https://docs.mongodb.com)
+- [Git](https://git-scm.com)
+
+**Frontend**
+
 - [ReactJS](https://reactjs.org)
+- [SASS](https://sass-lang.com)
 - [Apollo GraphQL](https://www.apollographql.com)
 - [NextJS](https://github.com/zeit/next.js/)
+- [Create React App](https://github.com/facebook/create-react-app)
+
+**Backend**
+
+- [ExpressJS](http://expressjs.com/fr/)
+- [GraphQL](https://graphql.org/learn/)
+- [Mongoose](http://mongoosejs.com)
+- [MongDB](https://docs.mongodb.com)
+- [Docker](https://docs.docker.com/reference/)
 
 ## Hébergement
 
