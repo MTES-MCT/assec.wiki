@@ -1,57 +1,47 @@
-[Official Documentation](https://git-scm.com)
-
-## Main
-
-**Clone a repository**
+**Dupliquer un repository**
 ```bash
 git clone https://github.com/betagouv/assec
 ```
 > Use SSH or HTTPS depends on your system configuration<br>
 > See [github's documentation](https://help.github.com/articles/connecting-to-github-with-ssh/) for more
 
-**Add changes to stage**
+**Ajouter des changements aux sources**
 ```bash
-# single file
-git add <path/to/my/file>
-# multiple files
-git add <path/to/my/file> <path/to/my/file> ...
-# all changes
+# Tout
 git add -A . 
+# git add <path/to/my/file>
+# git add <path/to/my/file> <path/to/my/file> ...
 ```
 
-**Save current staged changes in a new commit**
+**Ajouter les changements dans une nouvelle sauvegarde**
 ```bash
-git commit -m "My commit is awesome and it has a awesome commit message"
+git commit -m "Un message de commit explicite"
 ```
 
 **Update remote repository with pending commits**
 ```bash
 git push
-# You can use push with force-with-lease option
+# !!! DO NOT USE `git push --force`
 # In case you have amend or rebase your previous pushed commit
-git push --force-with-lease
+# git push --force-with-lease
 ```
 
-## Rebasing
-
-**Rebasing from a specific commit**
+**Rebase à partir d'un commit specifique**
 ```bash
 git rebase --interactive <commit_hash>
 ```
 
-## Stashing
-
-**List stashed**
+**Lister les sauvegardes temporaires**
 ```bash
 git stash list
 ```
 
-**Clear stashed**
+**Suppimer les sauvegardes temporaires**
 ```bash
 git stash clear
 ```
 
-**Apply stashed**
+**Appliquer les sauvegardes temporaires**
 ```bash
 git stash apply <index>
 ```

@@ -1,4 +1,4 @@
-## Install locally
+**Installation**
 
 ```bash
 # install with homebrew
@@ -10,39 +10,25 @@ sudo mkdir -p /mongodb/db
 sudo chmod -R go+w /mongodb/db
 ```
 
-## Start service locally
-
-**Start MongoDB with a DB path to**
-
-```bash
-mongod --dbpath <path to database defined at install>
-```
-
-**Start MongoDB with a config file**
+**Démarrer MongoDB avec un fichier de configuration spécifique**
 
 ```bash
 mongod --config <path to conf file>
 ```
 
-[Config file example](https://github.com/MTES-MCT/assec/blob/master/mongo/mongod.conf)
-
-## Commands
-
-**Dump a local Database to an archive file**
+**Dump d'une BDD locale vers un fichier zip**
 
 ```bash
 mongodump --archive=backups/local.gz --gzip --db <my database name>
 ```
 
-**Import a Database archive file**
+**Importer une BDD depuis un fichier zip**
 
 ```bash
 mongorestore --gzip --archive=backups/local.gz
 ```
 
-## From Docker
-
-**Connect to server**
+**Se connecter à la BDD dans un container Docker**
 
 ```bash
 docker exec -it <my container name> mongo
