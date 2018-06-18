@@ -5,6 +5,7 @@
 - [NodeJS v8.11.0](https://nodejs.org/en/)
 - [Yarn](https://yarnpkg.com/lang/en/)
 - [Git](https://git-scm.com)
+- [Node Foreman](https://github.com/strongloop/node-foreman)
 
 **Frontend**
 
