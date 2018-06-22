@@ -15,6 +15,9 @@
 4. **Récupération du projet et installation des librairies externes**
 ```bash
 git clone git@github.com:MTES-MCT/assec.git
+cd assec
+nvm use
+yarn install
 ```
 
 5. **Définir les noms de domaine utile aux applications**
@@ -24,9 +27,6 @@ Ajouter le contenu du fichier ./.kiss/hosts.example au fichier  /etc/hosts du sy
 6. **Lancer la compilation des containers Docker**
 
 ```bash
-cd assec
-nvm use
-yarn install
 yarn sass
 yarn build
 yarn compose
