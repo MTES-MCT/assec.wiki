@@ -24,6 +24,9 @@ sudo chmod -R go+w /mongodb/db
 5. **Récupération du projet et installation des librairies externes**
 ```bash
 git clone git@github.com:MTES-MCT/assec.git
+cd assec
+nvm use
+yarn install
 ```
 
 ## Usages
@@ -39,8 +42,6 @@ yarn mongo
 
 ```bash
 cd assec
-nvm use
-yarn install
 yarn sass
 yarn dev
 ```
