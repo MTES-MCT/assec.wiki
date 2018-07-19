@@ -10,3 +10,5 @@
   - start_date `Date`
 - **mtime** `Date`
 - **ctime** `Date`
+- *label `${this.shortname} - ${this.name}`
+- *slug `slugify(${this.label})`
