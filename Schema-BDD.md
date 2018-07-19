@@ -5,8 +5,8 @@
 - geojson: String
 - description: String
 - alerte:
--- situation: ID (suos)
--- end_date: Date
--- start_date: Date
+  - situation: ID (suos)
+  - end_date: Date
+  - start_date: Date
 - mtime: Date
 - ctime: Date
