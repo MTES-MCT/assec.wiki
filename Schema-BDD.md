@@ -25,12 +25,16 @@
 - *slug `slugify(${this.label})`
 
 **[subscribers](https://github.com/MTES-MCT/assec/blob/master/graph/src/mongodb/_subscribers.js)**
-- **department** `ObjectId` _(departments)_
-- **origines** `String` _(suos)_
-- **usages** `ObjectId` _(suos)_
-- **order** `Int`
-- **latlng** `ObjectId` _(departments)_
-- **createdAt** `Date`
-- **updatedAt** `Date`
+- **email** `String`
+- **preferences**
+  - department `ObjectId` _(departments)_
+  - origines `String` _(suos)_
+  - usages `ObjectId` _(suos)_
+  - order `Int`
+  - **latlng**
+    - lat `String`
+    - lng `String`
+ - **createdAt** `Date`
+ - **updatedAt** `Date`
 
 - *slug `slugify(${this.label})`
