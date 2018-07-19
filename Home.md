@@ -5,3 +5,5 @@
 
 - [Installation Locale](./Installation-Locale)
 - [Installation Docker](./Installation-sous-Docker)
+
+- [Schéma BDD](./Schema-BDD)
