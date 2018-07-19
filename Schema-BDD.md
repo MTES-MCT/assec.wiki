@@ -5,12 +5,12 @@
 - **geojson** `String`
 - **description** `String`
 - **alerte**
-  - situation `ID` _(suos)_
+  - situation `ObjectId` _(suos)_
   - end_date `Date`
   - start_date `Date`
-- **department** `ID` _(departments)_
-- **mtime** `Date`
-- **ctime** `Date`
+- **department** `ObjectId` _(departments)_
+- **createdAt** `Date`
+- **updatedAt** `Date`
 
 - *label `${this.shortname} - ${this.name}`
 - *slug `slugify(${this.label})`
@@ -18,8 +18,19 @@
 **[suos](https://github.com/MTES-MCT/assec/blob/master/graph/src/mongodb/_suos.js)**
 - **label** `String`
 - **order** `Int`
-- **department** `ID` _(departments)_
-- **mtime** `Date`
-- **ctime** `Date`
+- **department** `ObjectId` _(departments)_
+- **createdAt** `Date`
+- **updatedAt** `Date`
+
+- *slug `slugify(${this.label})`
+
+**[subscribers](https://github.com/MTES-MCT/assec/blob/master/graph/src/mongodb/_subscribers.js)**
+- **department** `ObjectId` _(departments)_
+- **origines** `String` _(suos)_
+- **usages** `ObjectId` _(suos)_
+- **order** `Int`
+- **latlng** `ObjectId` _(departments)_
+- **createdAt** `Date`
+- **updatedAt** `Date`
 
 - *slug `slugify(${this.label})`
