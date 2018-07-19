@@ -5,7 +5,7 @@
 - **geojson** `String`
 - **description** `String`
 - **alerte**
-  - situation `ID` (suos)
+  - situation `ID` _suos_
   - end_date `Date`
   - start_date `Date`
 - **mtime** `Date`
