@@ -1,12 +1,12 @@
 **[zones](https://github.com/MTES-MCT/assec/blob/master/graph/src/mongodb/_zones.js)**
-- name: String
-- shortname: String
-- order: Int
-- geojson: String
-- description: String
-- alerte:
-  - situation: ID (suos)
-  - end_date: Date
-  - start_date: Date
-- mtime: Date
-- ctime: Date
+- **name** `String`
+- **shortname** `String`
+- **order** `Int`
+- **geojson** `String`
+- **description** `String`
+- **alerte**
+  - situation `ID` (suos)
+  - end_date `Date`
+  - start_date `Date`
+- **mtime** `Date`
+- **ctime** `Date`
